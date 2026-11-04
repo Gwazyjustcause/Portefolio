@@ -1366,3 +1366,10 @@ body.lightbox-open{overflow:hidden}
   #adam .reflection h3{font-size:clamp(32px,6vw,46px)!important;line-height:1.12!important;letter-spacing:-.025em;margin:16px 0 24px}
   #adam .case-link{display:flex;justify-content:space-between;font-size:11px!important;line-height:1.5;margin-top:28px;padding:16px 18px}
 }
+
+/* Live project links — lightweight portfolio updates */
+.project-live-links{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:24px}
+.project-live-links .external{display:inline-block;text-decoration:none}
+.tools-live-links{margin:34px 0 12px;padding:18px 0;border-top:1px solid rgba(20,20,20,.22);border-bottom:1px solid rgba(20,20,20,.22)}
+.tools-live-links .live-links-label{font:700 10px/1 "DM Mono",monospace;letter-spacing:.08em;margin-right:auto}
+@media(max-width:700px){.project-live-links{align-items:flex-start;flex-direction:column;gap:14px;margin-top:20px}.tools-live-links{margin:26px 0 4px}.tools-live-links .live-links-label{margin:0 0 4px}}
