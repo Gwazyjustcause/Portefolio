@@ -1374,7 +1374,7 @@ body.lightbox-open{overflow:hidden}
 .tools-live-links .live-links-label{font:700 10px/1 "DM Mono",monospace;letter-spacing:.08em;margin-right:auto}
 @media(max-width:700px){.project-live-links{align-items:flex-start;flex-direction:column;gap:14px;margin-top:20px}.tools-live-links{margin:26px 0 4px}.tools-live-links .live-links-label{margin:0 0 4px}}
 
-/* 09 / Colour & retouching — responsive product image study */
+/* 05 / Colour & retouching — responsive product image study */
 #work .project.retouch:before{background:#899065}
 #work .project.retouch h3{font-size:clamp(38px,6.1vw,90px)}
 #colour-retouching{background:#e8e4da;color:#141414;border-top:1px solid var(--ink);scroll-margin-top:68px;min-height:0;padding:clamp(72px,8vw,130px) 3.5vw}
@@ -1409,3 +1409,28 @@ body.lightbox-open{overflow:hidden}
 @media(max-width:900px){#colour-retouching .retouch-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:700px){#colour-retouching{padding:76px 20px;scroll-margin-top:62px}#work .project.retouch h3{font-size:clamp(32px,9vw,62px)}#colour-retouching h2{font-size:clamp(48px,12vw,80px)}#colour-retouching .retouch-intro,#colour-retouching .retouch-process-head,#colour-retouching .retouch-footer{grid-template-columns:1fr;gap:18px}#colour-retouching .retouch-gallery{grid-template-columns:1fr;gap:28px}#colour-retouching .retouch-card figcaption{padding-top:12px}}
 @media(max-width:380px){#colour-retouching .retouch-steps{grid-template-columns:1fr}}
+
+/* Unified portfolio chrome; each project retains its own brand palette. */
+#work .project{--project-fill:var(--paper);--project-ink:var(--ink)}
+#work .project.adam{--project-fill:#101611;--project-ink:#f1f1e9}
+#work .project.rep{--project-fill:#d8ff32;--project-ink:#111}
+#work .project.bap{--project-fill:#edc8a3;--project-ink:#2b1810}
+#work .project.cuidar{--project-fill:#00476b;--project-ink:#fff}
+#work .project.retouch{--project-fill:#899065;--project-ink:#141414}
+#work .project.tools{--project-fill:#d6d0c3;--project-ink:#141414}
+#work .project.three{--project-fill:#080808;--project-ink:#f0ede5}
+#work .project.photo{--project-fill:#65788f;--project-ink:#fff}
+#work .project.paint{--project-fill:#dfd3bf;--project-ink:#141414}
+#work .project:before{background:var(--project-fill)}
+#work .project:hover,#work .project:focus-visible{color:var(--project-ink)}
+#work .project:focus-visible:before{transform:translateY(0)}
+#work .project:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+#work .project:hover p,#work .project:focus-visible p{opacity:1}
+#work .project.photo{--project-fill:#4f6277}
+#colour-retouching,#tools.tools-case,#photography.photography-editorial,#painting.painting-editorial{background:var(--paper);color:var(--ink)}
+#colour-retouching .retouch-steps article{background:#e8e4da}
+#colour-retouching,#tools.tools-case,#photography.photography-editorial,#painting.painting-editorial{border-top:1px solid var(--line)}
+/* Consistent anchor clearance for the sticky portfolio navigation. */
+main>section[id]{scroll-margin-top:68px}
+@media(max-width:700px){main>section[id]{scroll-margin-top:62px}}
+@media(prefers-reduced-motion:reduce){#work .project,#work .project:before{transition:none}}
