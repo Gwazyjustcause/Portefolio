@@ -4,7 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Gabriela Ferreira — Portfolio</title>
 <meta name="description" content="Gabriela Ferreira — multidisciplinary visual designer and artist based in Portugal.">
-<link rel="stylesheet" href="style.css?v=20261209-language-palette">
+<link rel="stylesheet" href="style.css?v=20261209-image-performance">
 </head>
 <body>
 <header><a class="name" href="#top">GABRIELA FERREIRA</a><nav><a href="#work" data-en="Work" data-pt="Projetos">Work</a><a href="#about" data-en="About" data-pt="Sobre">About</a><div class="lang-switch" aria-label="Language" data-label-en="Language" data-label-pt="Idioma"><button type="button" data-lang="en" class="active">EN</button><span>/</span><button type="button" data-lang="pt">PT</button></div></nav></header>
@@ -81,7 +81,7 @@
 <section id="rep" class="rep-case" aria-label="REP brand identity">
   <div class="rep-top"><p class="eyebrow"><span class="i18n" data-en="Case study 02 · Fitness brand identity" data-pt="Caso de estudo 02 · Identidade de marca de fitness">Case study 02 · Fitness brand identity</span></p><span>REP / 2026</span></div>
   <div class="rep-hero">
-    <div class="rep-hero-copy"><img class="rep-wordmark" src="assets/REP/REPLOGOLB.svg" alt="REP" decoding="async"><h2><span class="i18n" data-en="Progress starts<br>with one rep." data-pt="O progresso começa<br>com uma repetição.">Progress starts<br>with one rep.</span></h2><p><span class="i18n" data-en="A fitness identity built around the smallest unit of progress: showing up, doing the work, and repeating it." data-pt="Uma identidade de fitness construída à volta da menor unidade de progresso: aparecer, fazer o trabalho e repeti-lo.">A fitness identity built around the smallest unit of progress: showing up, doing the work, and repeating it.</span></p></div>
+    <div class="rep-hero-copy"><img class="rep-wordmark" src="assets/REP/REPLOGOLB.svg" alt="REP" decoding="async" loading="lazy"><h2><span class="i18n" data-en="Progress starts<br>with one rep." data-pt="O progresso começa<br>com uma repetição.">Progress starts<br>with one rep.</span></h2><p><span class="i18n" data-en="A fitness identity built around the smallest unit of progress: showing up, doing the work, and repeating it." data-pt="Uma identidade de fitness construída à volta da menor unidade de progresso: aparecer, fazer o trabalho e repeti-lo.">A fitness identity built around the smallest unit of progress: showing up, doing the work, and repeating it.</span></p></div>
     <figure class="rep-hero-image"><img src="assets/REP/clothes.webp" width="2400" height="1600" alt="REP hoodie and training bottle brand mockup" loading="lazy" decoding="async"><figcaption><span class="i18n" data-en="APPAREL + GEAR / BRAND MOCKUP" data-pt="VESTUÁRIO + EQUIPAMENTO / MOCKUP DE MARCA">APPAREL + GEAR / BRAND MOCKUP</span></figcaption></figure>
   </div>
   <div class="rep-philosophy"><article><span>01</span><h3>REPEAT.</h3><p><span class="i18n" data-en="Show up again. Ordinary sessions, done often." data-pt="Voltar a aparecer. Sessões comuns, feitas com frequência.">Show up again. Ordinary sessions, done often.</span></p></article><article><span>02</span><h3>EVOLVE.</h3><p><span class="i18n" data-en="Adjust, learn and get stronger through the work." data-pt="Ajustar, aprender e ficar mais forte através do trabalho.">Adjust, learn and get stronger through the work.</span></p></article><article><span>03</span><h3>PROGRESS.</h3><p><span class="i18n" data-en="Make the small wins visible. Let them add up." data-pt="Tornar visíveis as pequenas conquistas. Deixá-las somar.">Make the small wins visible. Let them add up.</span></p></article></div>
@@ -105,7 +105,7 @@
 <div class="bap-hero">
   <div class="bap-hero-copy">
     <div class="case-top"><p class="eyebrow"><span class="i18n" data-en="Case study 03 · Self-initiated brand concept · 2025" data-pt="Caso de estudo 03 · Conceito de marca autoral · 2025">Case study 03 · Self-initiated brand concept · 2025</span></p><span class="bap-index">03</span></div>
-    <img class="bap-logo" src="assets/BAP!/BAP!red.svg" alt="BAP! logo">
+    <img class="bap-logo" src="assets/BAP!/BAP!red.svg" alt="BAP! logo" loading="lazy" decoding="async">
     <h2><span class="i18n" data-en="Rice is the beginning." data-pt="O arroz é o começo.">Rice is the beginning.</span></h2>
     <p class="bap-lead"><span class="i18n" data-en="BAP! is a modern Korean restaurant concept built around one idea: rice is not a side note — it is where the meal starts." data-pt="BAP! é um conceito de restaurante coreano moderno construído em torno de uma ideia: o arroz não é um acompanhamento — é onde a refeição começa.">BAP! is a modern Korean restaurant concept built around one idea: rice is not a side note — it is where the meal starts.</span></p>
     <div class="bap-tags"><span data-en="BRAND IDENTITY" data-pt="IDENTIDADE DE MARCA">BRAND IDENTITY</span><span data-en="RESTAURANT" data-pt="RESTAURANTE">RESTAURANT</span><span data-en="CAMPAIGN" data-pt="CAMPANHA">CAMPAIGN</span><span>2025</span></div>
@@ -150,7 +150,7 @@
     </div>
     <div class="cv5-logo-field">
       <span class="cv5-corner" data-en="IDENTITY / 2024" data-pt="IDENTIDADE / 2024">IDENTITY / 2024</span>
-      <img src="assets/cuidar/CUIDAR+.svg" alt="Cuidar+ current logo" decoding="async">
+      <img src="assets/cuidar/CUIDAR+.svg" alt="Cuidar+ current logo" decoding="async" loading="lazy">
     </div>
   </div>
 </div>
@@ -395,8 +395,8 @@
   img.setAttribute('tabindex','0');
   img.setAttribute('role','button');
   const open=()=>{
-   lightboxImg.src=img.currentSrc||img.src;
-   lightboxImg.alt=img.alt||'Painting';
+   lightboxImg.src=img.dataset.full||img.src||img.currentSrc;
+   lightboxImg.alt=img.alt||'';
    const fig=img.closest('figure');
    const title=fig&&fig.querySelector('figcaption b');
    lightboxCaption.textContent=title?title.textContent:'';

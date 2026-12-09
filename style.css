@@ -1434,3 +1434,12 @@ body.lightbox-open{overflow:hidden}
 main>section[id]{scroll-margin-top:68px}
 @media(max-width:700px){main>section[id]{scroll-margin-top:62px}}
 @media(prefers-reduced-motion:reduce){#work .project,#work .project:before{transition:none}}
+
+/* Defer off-screen gallery layout while keeping the initial navigation responsive.
+   The images retain intrinsic dimensions; no visual changes or hidden content. */
+@supports (content-visibility:auto){
+  #photography .photo-series,#painting .paint-series-block,#painting .paint-favourites{
+    content-visibility:auto;
+    contain-intrinsic-size:auto 1000px;
+  }
+}
