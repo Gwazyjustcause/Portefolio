@@ -1373,3 +1373,39 @@ body.lightbox-open{overflow:hidden}
 .tools-live-links{margin:34px 0 12px;padding:18px 0;border-top:1px solid rgba(20,20,20,.22);border-bottom:1px solid rgba(20,20,20,.22)}
 .tools-live-links .live-links-label{font:700 10px/1 "DM Mono",monospace;letter-spacing:.08em;margin-right:auto}
 @media(max-width:700px){.project-live-links{align-items:flex-start;flex-direction:column;gap:14px;margin-top:20px}.tools-live-links{margin:26px 0 4px}.tools-live-links .live-links-label{margin:0 0 4px}}
+
+/* 09 / Colour & retouching — responsive product image study */
+#work .project.retouch:before{background:#899065}
+#work .project.retouch h3{font-size:clamp(38px,6.1vw,90px)}
+#colour-retouching{background:#e8e4da;color:#141414;border-top:1px solid var(--ink);scroll-margin-top:68px;min-height:0;padding:clamp(72px,8vw,130px) 3.5vw}
+#colour-retouching .retouch-head>.eyebrow{margin:0 0 25px}
+#colour-retouching h2{font:500 clamp(54px,9vw,140px)/.93 Inter,sans-serif;letter-spacing:-.075em;margin:0 0 clamp(32px,5vw,75px);max-width:1300px;overflow-wrap:normal}
+#colour-retouching .retouch-intro{display:grid;grid-template-columns:1fr minmax(0,.8fr);gap:5vw;align-items:end;margin:0 0 36px}
+#colour-retouching .retouch-intro h3,#colour-retouching .retouch-process-head h3{font:400 clamp(35px,4.4vw,70px)/1.02 "Instrument Serif",Georgia,serif;letter-spacing:-.025em;margin:0;max-width:680px}
+#colour-retouching .retouch-intro p{font-size:16px;line-height:1.65;max-width:620px;margin:0}
+#colour-retouching .retouch-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.4vw,24px)}
+#colour-retouching .retouch-card{margin:0;min-width:0}
+#colour-retouching .retouch-card img{display:block;width:100%;height:auto;aspect-ratio:2048/1807;object-fit:contain;background:#d6d1c7}
+#colour-retouching .retouch-card img:focus-visible{outline:2px solid #141414;outline-offset:3px}
+#colour-retouching .retouch-card figcaption{padding:18px 0 0}
+#colour-retouching .retouch-card-label{display:flex;gap:12px;align-items:center}
+#colour-retouching .retouch-swatch{background:var(--swatch);width:36px;height:36px;flex-shrink:0;border:1px solid #14141425}
+#colour-retouching .retouch-code{display:block;font:10px/1.5 "DM Mono",monospace;letter-spacing:.025em}
+#colour-retouching .retouch-card b{display:block;font-size:clamp(17px,1.65vw,25px);font-weight:500;line-height:1.15;letter-spacing:-.035em}
+#colour-retouching .retouch-card figcaption p{font-size:13px;line-height:1.55;margin:10px 0 0;max-width:420px;color:#494741}
+#colour-retouching .retouch-credit{font:11px/1.65 "DM Mono",monospace;color:#494741;margin:26px 0 0}
+#colour-retouching .retouch-credit a{text-decoration:underline;text-underline-offset:3px}
+#colour-retouching .retouch-process{border-top:1px solid var(--ink);margin-top:clamp(48px,7vw,100px);padding-top:30px}
+#colour-retouching .retouch-process-head{display:grid;grid-template-columns:1fr 2fr;gap:3vw;align-items:start;margin-bottom:32px}
+#colour-retouching .retouch-process-head .eyebrow{margin:5px 0 0}
+#colour-retouching .retouch-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+#colour-retouching .retouch-steps article{background:#f0ede5;padding:clamp(18px,2.4vw,38px);min-width:0}
+#colour-retouching .retouch-steps article>span{font:11px "DM Mono",monospace;color:#555}
+#colour-retouching .retouch-steps h4{font-size:clamp(19px,2.05vw,30px);line-height:1.12;letter-spacing:-.04em;font-weight:500;margin:34px 0 12px}
+#colour-retouching .retouch-steps p{font-size:14px;line-height:1.6;margin:0}
+#colour-retouching .retouch-footer{display:grid;grid-template-columns:1.4fr 1fr;gap:4vw;border-top:1px solid var(--line);margin-top:34px;padding-top:22px;align-items:start}
+#colour-retouching .retouch-footer p{margin:0 0 8px;line-height:1.55}
+#colour-retouching .retouch-footer .retouch-note{font:11px/1.6 "DM Mono",monospace;color:#494741;max-width:470px}
+@media(max-width:900px){#colour-retouching .retouch-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){#colour-retouching{padding:76px 20px;scroll-margin-top:62px}#work .project.retouch h3{font-size:clamp(32px,9vw,62px)}#colour-retouching h2{font-size:clamp(48px,12vw,80px)}#colour-retouching .retouch-intro,#colour-retouching .retouch-process-head,#colour-retouching .retouch-footer{grid-template-columns:1fr;gap:18px}#colour-retouching .retouch-gallery{grid-template-columns:1fr;gap:28px}#colour-retouching .retouch-card figcaption{padding-top:12px}}
+@media(max-width:380px){#colour-retouching .retouch-steps{grid-template-columns:1fr}}
